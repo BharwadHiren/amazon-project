@@ -1,0 +1,36 @@
+/* Basic styling to enhance appearance */
+
+body {
+  background-color: gray;
+  font-family: 'Poppins', sans-serif;
+}
+
+h2 {
+  font-weight: 600;
+}
+
+table {
+  background-color:black;
+  border-radius: 8px;
+}
+
+td {
+  vertical-align: middle;
+  padding: 12px !important;
+}
+
+.form-control {
+  border-radius: 8px;
+}
+
+.btn {
+  border-radius: 20px;
+}
+
+.container {
+  max-width: 600px;
+}
+
+.mt-5 {
+  margin-top: 3rem !important;
+}
